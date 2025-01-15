@@ -1,5 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 import base from "../web/tailwind.config";
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 export default {
   ...base,

@@ -4,10 +4,10 @@
   "private": true,
   "scripts": {
     "clean": "rimraf .turbo node_modules .next",
-    "dev": "next dev -p 3002 --turbopack",
+    "dev": "node init && next dev -p 3002 --turbopack",
     "go": "next dev -p 3002 --turbopack",
-    "build": "next build",
-    "start": "next start",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
